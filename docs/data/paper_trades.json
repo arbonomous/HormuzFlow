@@ -1,54 +1,45 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-11 06:21 UTC",
+  "updated_at": "2026-12-11 16:05 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
-  "cash": 37506.32,
-  "equity": 99664.21,
-  "realized_pnl_usd": 787.3,
-  "unrealized_pnl_usd": -1123.09,
-  "total_return_pct": -0.34,
-  "win_rate_pct": 57.1,
+  "cash": 96717.38,
+  "equity": 96717.38,
+  "realized_pnl_usd": -3282.62,
+  "unrealized_pnl_usd": 0.0,
+  "total_return_pct": -3.28,
+  "win_rate_pct": 44.4,
   "last_regime": "BEARISH",
-  "open_positions": [
-    {
-      "ticker": "DHT",
-      "name": "DHT Holdings",
-      "side": "LONG",
-      "opened_at": "2026-12-08 02:45 UTC",
-      "entry_price": 22.92,
-      "current_price": 22.57,
-      "stop_price": 21.73,
-      "target_price": 25.11,
-      "shares": 1283,
-      "notional": 29406.36,
-      "risk_usd": 1526.77,
-      "conviction": 66.3,
-      "rationale": "Hormuz shock +33.3 + congestion surge favoring tanker dayrates",
-      "unrealized_pnl_usd": -449.05,
-      "unrealized_pnl_pct": -1.53,
-      "hold_days": 3
-    },
+  "open_positions": [],
+  "closed_trades": [
     {
       "ticker": "STNG",
-      "name": "Scorpio Tankers",
       "side": "LONG",
       "opened_at": "2026-12-08 23:54 UTC",
+      "closed_at": "2026-12-11 16:05 UTC",
       "entry_price": 82.42,
-      "current_price": 80.78,
-      "stop_price": 78.73,
-      "target_price": 89.2,
+      "exit_price": 77.2,
       "shares": 411,
-      "notional": 33874.62,
-      "risk_usd": 1516.59,
-      "conviction": 73.2,
-      "rationale": "Hormuz shock +33.3 + congestion surge favoring tanker dayrates",
-      "unrealized_pnl_usd": -674.04,
-      "unrealized_pnl_pct": -1.99,
-      "hold_days": 3
-    }
-  ],
-  "closed_trades": [
+      "pnl_usd": -2145.42,
+      "pnl_pct": -6.33,
+      "r_multiple": -1.41,
+      "hold_days": 3,
+      "exit_reason": "STOP_OUT"
+    },
+    {
+      "ticker": "DHT",
+      "side": "LONG",
+      "opened_at": "2026-12-08 02:45 UTC",
+      "closed_at": "2026-12-11 16:05 UTC",
+      "entry_price": 22.92,
+      "exit_price": 21.42,
+      "shares": 1283,
+      "pnl_usd": -1924.5,
+      "pnl_pct": -6.54,
+      "r_multiple": -1.26,
+      "hold_days": 3,
+      "exit_reason": "STOP_OUT"
+    },
     {
       "ticker": "FRO",
       "side": "LONG",
@@ -296,9 +287,40 @@
     {
       "timestamp": "2026-12-11 06:21 UTC",
       "equity": 99664.21
+    },
+    {
+      "timestamp": "2026-12-11 16:05 UTC",
+      "equity": 96717.38
     }
   ],
   "alerts": [
+    {
+      "id": "QUEUE_SURGE-SYS-202612111605",
+      "timestamp": "2026-12-11 16:05 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (521 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
+    {
+      "id": "STOP_OUT-DHT-202612111605",
+      "timestamp": "2026-12-11 16:05 UTC",
+      "kind": "STOP_OUT",
+      "severity": "CRITICAL",
+      "ticker": "DHT",
+      "title": "Paper STOP OUT \u2014 LONG DHT",
+      "message": "Closed 1283 sh @ $21.42 (entry $22.92) | P&L -1924.50 (-6.54%)."
+    },
+    {
+      "id": "STOP_OUT-STNG-202612111605",
+      "timestamp": "2026-12-11 16:05 UTC",
+      "kind": "STOP_OUT",
+      "severity": "CRITICAL",
+      "ticker": "STNG",
+      "title": "Paper STOP OUT \u2014 LONG STNG",
+      "message": "Closed 411 sh @ $77.20 (entry $82.42) | P&L -2145.42 (-6.33%)."
+    },
     {
       "id": "QUEUE_SURGE-SYS-202612110621",
       "timestamp": "2026-12-11 06:21 UTC",
@@ -631,33 +653,6 @@
       "ticker": "STNG",
       "title": "Opened Paper LONG STNG (74/100)",
       "message": "Entry $81.14 \u00d7 403 sh ($32,699) | Target $88.08 | Stop $77.36."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202611300929",
-      "timestamp": "2026-11-30 09:29 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (601 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202611292016",
-      "timestamp": "2026-11-29 20:16 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (613 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202611290648",
-      "timestamp": "2026-11-29 06:48 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (604 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
     }
   ]
 }
