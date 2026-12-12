@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-12 06:19 UTC",
+  "updated_at": "2026-12-12 14:23 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 96717.38,
@@ -9,7 +9,7 @@
   "unrealized_pnl_usd": 0.0,
   "total_return_pct": -3.28,
   "win_rate_pct": 44.4,
-  "last_regime": "BEARISH",
+  "last_regime": "BULLISH",
   "open_positions": [],
   "closed_trades": [
     {
@@ -295,9 +295,31 @@
     {
       "timestamp": "2026-12-12 06:19 UTC",
       "equity": 96717.38
+    },
+    {
+      "timestamp": "2026-12-12 14:23 UTC",
+      "equity": 96717.38
     }
   ],
   "alerts": [
+    {
+      "id": "REGIME_FLIP-SYS-202612121423",
+      "timestamp": "2026-12-12 14:23 UTC",
+      "kind": "REGIME_FLIP",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Regime Flipped -> BULLISH",
+      "message": "Composite Supply Shock moved to -2.6 (prior regime: BEARISH)."
+    },
+    {
+      "id": "QUEUE_SURGE-SYS-202612121423",
+      "timestamp": "2026-12-12 14:23 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (547 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "QUEUE_SURGE-SYS-202612120619",
       "timestamp": "2026-12-12 06:19 UTC",
@@ -639,24 +661,6 @@
       "ticker": null,
       "title": "Hormuz Queue Surge (606 Ships Waiting)",
       "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "TIME_STOP-DHT-202612010329",
-      "timestamp": "2026-12-01 03:29 UTC",
-      "kind": "TIME_STOP",
-      "severity": "HIGH",
-      "ticker": "DHT",
-      "title": "Paper TIME STOP \u2014 LONG DHT",
-      "message": "Closed 955 sh @ $22.20 (entry $20.92) | P&L +1222.40 (+6.12%)."
-    },
-    {
-      "id": "OPEN-DHT-202612010329",
-      "timestamp": "2026-12-01 03:29 UTC",
-      "kind": "OPEN",
-      "severity": "HIGH",
-      "ticker": "DHT",
-      "title": "Opened Paper LONG DHT (74/100)",
-      "message": "Entry $22.22 \u00d7 1112 sh ($24,709) | Target $24.75 | Stop $20.85."
     }
   ]
 }
