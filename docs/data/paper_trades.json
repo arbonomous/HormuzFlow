@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-15 10:31 UTC",
+  "updated_at": "2026-12-15 20:01 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 96717.38,
@@ -9,7 +9,7 @@
   "unrealized_pnl_usd": 0.0,
   "total_return_pct": -3.28,
   "win_rate_pct": 44.4,
-  "last_regime": "BULLISH",
+  "last_regime": "BEARISH",
   "open_positions": [],
   "closed_trades": [
     {
@@ -315,9 +315,31 @@
     {
       "timestamp": "2026-12-15 10:31 UTC",
       "equity": 96717.38
+    },
+    {
+      "timestamp": "2026-12-15 20:01 UTC",
+      "equity": 96717.38
     }
   ],
   "alerts": [
+    {
+      "id": "REGIME_FLIP-SYS-202612152001",
+      "timestamp": "2026-12-15 20:01 UTC",
+      "kind": "REGIME_FLIP",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Regime Flipped -> BEARISH",
+      "message": "Composite Supply Shock moved to -0.7 (prior regime: BULLISH)."
+    },
+    {
+      "id": "QUEUE_SURGE-SYS-202612152001",
+      "timestamp": "2026-12-15 20:01 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (556 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "REGIME_FLIP-SYS-202612151031",
       "timestamp": "2026-12-15 10:31 UTC",
@@ -659,24 +681,6 @@
       "ticker": "STNG",
       "title": "Paper STOP OUT \u2014 LONG STNG",
       "message": "Closed 403 sh @ $76.99 (entry $81.14) | P&L -1672.45 (-5.11%)."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202612022226",
-      "timestamp": "2026-12-02 22:26 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (596 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "REGIME_FLIP-SYS-202612021132",
-      "timestamp": "2026-12-02 11:32 UTC",
-      "kind": "REGIME_FLIP",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Regime Flipped -> BULLISH",
-      "message": "Composite Supply Shock moved to +23.6 (prior regime: BEARISH)."
     }
   ]
 }
