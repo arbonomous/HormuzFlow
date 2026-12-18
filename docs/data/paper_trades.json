@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-18 06:16 UTC",
+  "updated_at": "2026-12-18 13:40 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 96717.38,
@@ -351,9 +351,22 @@
     {
       "timestamp": "2026-12-18 06:16 UTC",
       "equity": 96717.38
+    },
+    {
+      "timestamp": "2026-12-18 13:40 UTC",
+      "equity": 96717.38
     }
   ],
   "alerts": [
+    {
+      "id": "QUEUE_SURGE-SYS-202612181340",
+      "timestamp": "2026-12-18 13:40 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (516 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "REGIME_FLIP-SYS-202612180616",
       "timestamp": "2026-12-18 06:16 UTC",
@@ -704,15 +717,6 @@
       "ticker": "STNG",
       "title": "Opened Paper LONG STNG (73/100)",
       "message": "Entry $82.42 \u00d7 411 sh ($33,875) | Target $89.20 | Stop $78.73."
-    },
-    {
-      "id": "REGIME_FLIP-SYS-202612080245",
-      "timestamp": "2026-12-08 02:45 UTC",
-      "kind": "REGIME_FLIP",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Regime Flipped -> BULLISH",
-      "message": "Composite Supply Shock moved to +33.3 (prior regime: BEARISH)."
     }
   ]
 }
