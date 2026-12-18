@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-18 17:58 UTC",
+  "updated_at": "2026-12-18 22:36 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 96717.38,
@@ -9,7 +9,7 @@
   "unrealized_pnl_usd": 0.0,
   "total_return_pct": -3.28,
   "win_rate_pct": 44.4,
-  "last_regime": "BULLISH",
+  "last_regime": "BEARISH",
   "open_positions": [],
   "closed_trades": [
     {
@@ -359,9 +359,31 @@
     {
       "timestamp": "2026-12-18 17:58 UTC",
       "equity": 96717.38
+    },
+    {
+      "timestamp": "2026-12-18 22:36 UTC",
+      "equity": 96717.38
     }
   ],
   "alerts": [
+    {
+      "id": "REGIME_FLIP-SYS-202612182236",
+      "timestamp": "2026-12-18 22:36 UTC",
+      "kind": "REGIME_FLIP",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Regime Flipped -> BEARISH",
+      "message": "Composite Supply Shock moved to -6.3 (prior regime: BULLISH)."
+    },
+    {
+      "id": "QUEUE_SURGE-SYS-202612182236",
+      "timestamp": "2026-12-18 22:36 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (518 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "QUEUE_SURGE-SYS-202612181758",
       "timestamp": "2026-12-18 17:58 UTC",
@@ -703,24 +725,6 @@
       "ticker": null,
       "title": "Hormuz Regime Flipped -> BEARISH",
       "message": "Composite Supply Shock moved to +15.5 (prior regime: BULLISH)."
-    },
-    {
-      "id": "TARGET_HIT-FRO-202612082354",
-      "timestamp": "2026-12-08 23:54 UTC",
-      "kind": "TARGET_HIT",
-      "severity": "HIGH",
-      "ticker": "FRO",
-      "title": "Paper TARGET HIT \u2014 LONG FRO",
-      "message": "Closed 604 sh @ $51.55 (entry $46.92) | P&L +2796.52 (+9.87%)."
-    },
-    {
-      "id": "OPEN-FRO-202612082354",
-      "timestamp": "2026-12-08 23:54 UTC",
-      "kind": "OPEN",
-      "severity": "HIGH",
-      "ticker": "FRO",
-      "title": "Opened Paper LONG FRO (73/100)",
-      "message": "Entry $51.61 \u00d7 594 sh ($30,656) | Target $56.36 | Stop $49.02."
     }
   ]
 }
