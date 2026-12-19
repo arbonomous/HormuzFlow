@@ -1,16 +1,71 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-18 22:36 UTC",
+  "updated_at": "2026-12-19 04:41 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
-  "cash": 96717.38,
-  "equity": 96717.38,
+  "cash": 26128.15,
+  "equity": 96684.9,
   "realized_pnl_usd": -3282.62,
-  "unrealized_pnl_usd": 0.0,
-  "total_return_pct": -3.28,
+  "unrealized_pnl_usd": -32.48,
+  "total_return_pct": -3.32,
   "win_rate_pct": 44.4,
-  "last_regime": "BEARISH",
-  "open_positions": [],
+  "last_regime": "BULLISH",
+  "open_positions": [
+    {
+      "ticker": "FRO",
+      "name": "Frontline plc",
+      "side": "LONG",
+      "opened_at": "2026-12-19 04:41 UTC",
+      "entry_price": 47.69,
+      "current_price": 47.67,
+      "stop_price": 44.52,
+      "target_price": 53.55,
+      "shares": 457,
+      "notional": 21794.33,
+      "risk_usd": 1448.69,
+      "conviction": 57.8,
+      "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
+      "unrealized_pnl_usd": -9.14,
+      "unrealized_pnl_pct": -0.04,
+      "hold_days": 0
+    },
+    {
+      "ticker": "DHT",
+      "name": "DHT Holdings",
+      "side": "LONG",
+      "opened_at": "2026-12-19 04:41 UTC",
+      "entry_price": 22.35,
+      "current_price": 22.34,
+      "stop_price": 20.88,
+      "target_price": 25.06,
+      "shares": 986,
+      "notional": 22037.1,
+      "risk_usd": 1449.42,
+      "conviction": 57.8,
+      "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
+      "unrealized_pnl_usd": -9.86,
+      "unrealized_pnl_pct": -0.04,
+      "hold_days": 0
+    },
+    {
+      "ticker": "STNG",
+      "name": "Scorpio Tankers",
+      "side": "LONG",
+      "opened_at": "2026-12-19 04:41 UTC",
+      "entry_price": 79.4,
+      "current_price": 79.36,
+      "stop_price": 75.1,
+      "target_price": 87.3,
+      "shares": 337,
+      "notional": 26757.8,
+      "risk_usd": 1449.1,
+      "conviction": 57.8,
+      "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
+      "unrealized_pnl_usd": -13.48,
+      "unrealized_pnl_pct": -0.05,
+      "hold_days": 0
+    }
+  ],
   "closed_trades": [
     {
       "ticker": "STNG",
@@ -363,9 +418,58 @@
     {
       "timestamp": "2026-12-18 22:36 UTC",
       "equity": 96717.38
+    },
+    {
+      "timestamp": "2026-12-19 04:41 UTC",
+      "equity": 96684.9
     }
   ],
   "alerts": [
+    {
+      "id": "REGIME_FLIP-SYS-202612190441",
+      "timestamp": "2026-12-19 04:41 UTC",
+      "kind": "REGIME_FLIP",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Regime Flipped -> BULLISH",
+      "message": "Composite Supply Shock moved to +17.0 (prior regime: BEARISH)."
+    },
+    {
+      "id": "QUEUE_SURGE-SYS-202612190441",
+      "timestamp": "2026-12-19 04:41 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (509 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
+    {
+      "id": "OPEN-FRO-202612190441",
+      "timestamp": "2026-12-19 04:41 UTC",
+      "kind": "OPEN",
+      "severity": "HIGH",
+      "ticker": "FRO",
+      "title": "Opened Paper LONG FRO (58/100)",
+      "message": "Entry $47.69 \u00d7 457 sh ($21,794) | Target $53.55 | Stop $44.52."
+    },
+    {
+      "id": "OPEN-DHT-202612190441",
+      "timestamp": "2026-12-19 04:41 UTC",
+      "kind": "OPEN",
+      "severity": "HIGH",
+      "ticker": "DHT",
+      "title": "Opened Paper LONG DHT (58/100)",
+      "message": "Entry $22.35 \u00d7 986 sh ($22,037) | Target $25.06 | Stop $20.88."
+    },
+    {
+      "id": "OPEN-STNG-202612190441",
+      "timestamp": "2026-12-19 04:41 UTC",
+      "kind": "OPEN",
+      "severity": "HIGH",
+      "ticker": "STNG",
+      "title": "Opened Paper LONG STNG (58/100)",
+      "message": "Entry $79.40 \u00d7 337 sh ($26,758) | Target $87.30 | Stop $75.10."
+    },
     {
       "id": "REGIME_FLIP-SYS-202612182236",
       "timestamp": "2026-12-18 22:36 UTC",
@@ -680,51 +784,6 @@
       "ticker": null,
       "title": "Hormuz Regime Flipped -> BEARISH",
       "message": "Composite Supply Shock moved to +7.1 (prior regime: BULLISH)."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202612101504",
-      "timestamp": "2026-12-10 15:04 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (506 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "REGIME_FLIP-SYS-202612100353",
-      "timestamp": "2026-12-10 03:53 UTC",
-      "kind": "REGIME_FLIP",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Regime Flipped -> BULLISH",
-      "message": "Composite Supply Shock moved to +11.9 (prior regime: BEARISH)."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202612100353",
-      "timestamp": "2026-12-10 03:53 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (470 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "STOP_OUT-FRO-202612100353",
-      "timestamp": "2026-12-10 03:53 UTC",
-      "kind": "STOP_OUT",
-      "severity": "CRITICAL",
-      "ticker": "FRO",
-      "title": "Paper STOP OUT \u2014 LONG FRO",
-      "message": "Closed 594 sh @ $48.71 (entry $51.61) | P&L -1722.60 (-5.62%)."
-    },
-    {
-      "id": "REGIME_FLIP-SYS-202612091222",
-      "timestamp": "2026-12-09 12:22 UTC",
-      "kind": "REGIME_FLIP",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Regime Flipped -> BEARISH",
-      "message": "Composite Supply Shock moved to +15.5 (prior regime: BULLISH)."
     }
   ]
 }
