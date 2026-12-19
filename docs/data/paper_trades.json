@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-19 11:45 UTC",
+  "updated_at": "2026-12-19 16:50 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 26128.15,
@@ -426,9 +426,22 @@
     {
       "timestamp": "2026-12-19 11:45 UTC",
       "equity": 96684.9
+    },
+    {
+      "timestamp": "2026-12-19 16:50 UTC",
+      "equity": 96684.9
     }
   ],
   "alerts": [
+    {
+      "id": "QUEUE_SURGE-SYS-202612191650",
+      "timestamp": "2026-12-19 16:50 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (450 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "QUEUE_SURGE-SYS-202612191145",
       "timestamp": "2026-12-19 11:45 UTC",
@@ -779,15 +792,6 @@
       "ticker": "STNG",
       "title": "Paper STOP OUT \u2014 LONG STNG",
       "message": "Closed 411 sh @ $77.20 (entry $82.42) | P&L -2145.42 (-6.33%)."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202612110621",
-      "timestamp": "2026-12-11 06:21 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (509 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
     }
   ]
 }
