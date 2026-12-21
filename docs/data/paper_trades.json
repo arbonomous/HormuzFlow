@@ -1,13 +1,13 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-21 06:55 UTC",
+  "updated_at": "2026-12-21 16:40 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 26128.15,
-  "equity": 96684.9,
+  "equity": 98140.75,
   "realized_pnl_usd": -3282.62,
-  "unrealized_pnl_usd": -32.48,
-  "total_return_pct": -3.32,
+  "unrealized_pnl_usd": 1423.37,
+  "total_return_pct": -1.86,
   "win_rate_pct": 44.4,
   "last_regime": "BULLISH",
   "open_positions": [
@@ -17,7 +17,7 @@
       "side": "LONG",
       "opened_at": "2026-12-19 04:41 UTC",
       "entry_price": 47.69,
-      "current_price": 47.67,
+      "current_price": 49.22,
       "stop_price": 44.52,
       "target_price": 53.55,
       "shares": 457,
@@ -25,8 +25,8 @@
       "risk_usd": 1448.69,
       "conviction": 57.8,
       "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
-      "unrealized_pnl_usd": -9.14,
-      "unrealized_pnl_pct": -0.04,
+      "unrealized_pnl_usd": 699.21,
+      "unrealized_pnl_pct": 3.21,
       "hold_days": 1
     },
     {
@@ -35,7 +35,7 @@
       "side": "LONG",
       "opened_at": "2026-12-19 04:41 UTC",
       "entry_price": 22.35,
-      "current_price": 22.34,
+      "current_price": 22.77,
       "stop_price": 20.88,
       "target_price": 25.06,
       "shares": 986,
@@ -43,8 +43,8 @@
       "risk_usd": 1449.42,
       "conviction": 57.8,
       "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
-      "unrealized_pnl_usd": -9.86,
-      "unrealized_pnl_pct": -0.04,
+      "unrealized_pnl_usd": 414.12,
+      "unrealized_pnl_pct": 1.88,
       "hold_days": 1
     },
     {
@@ -53,7 +53,7 @@
       "side": "LONG",
       "opened_at": "2026-12-19 04:41 UTC",
       "entry_price": 79.4,
-      "current_price": 79.36,
+      "current_price": 80.32,
       "stop_price": 75.1,
       "target_price": 87.3,
       "shares": 337,
@@ -61,8 +61,8 @@
       "risk_usd": 1449.1,
       "conviction": 57.8,
       "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
-      "unrealized_pnl_usd": -13.48,
-      "unrealized_pnl_pct": -0.05,
+      "unrealized_pnl_usd": 310.04,
+      "unrealized_pnl_pct": 1.16,
       "hold_days": 1
     }
   ],
@@ -454,9 +454,22 @@
     {
       "timestamp": "2026-12-21 06:55 UTC",
       "equity": 96684.9
+    },
+    {
+      "timestamp": "2026-12-21 16:40 UTC",
+      "equity": 98140.75
     }
   ],
   "alerts": [
+    {
+      "id": "QUEUE_SURGE-SYS-202612211640",
+      "timestamp": "2026-12-21 16:40 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (513 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "QUEUE_SURGE-SYS-202612210655",
       "timestamp": "2026-12-21 06:55 UTC",
@@ -806,15 +819,6 @@
       "severity": "HIGH",
       "ticker": null,
       "title": "Hormuz Queue Surge (574 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202612130727",
-      "timestamp": "2026-12-13 07:27 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (541 Ships Waiting)",
       "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
     }
   ]
