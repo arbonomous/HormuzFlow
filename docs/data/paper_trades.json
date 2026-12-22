@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-21 21:25 UTC",
+  "updated_at": "2026-12-22 07:19 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 26128.15,
@@ -27,7 +27,7 @@
       "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
       "unrealized_pnl_usd": 319.9,
       "unrealized_pnl_pct": 1.47,
-      "hold_days": 1
+      "hold_days": 2
     },
     {
       "ticker": "DHT",
@@ -45,7 +45,7 @@
       "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
       "unrealized_pnl_usd": 98.6,
       "unrealized_pnl_pct": 0.45,
-      "hold_days": 1
+      "hold_days": 2
     },
     {
       "ticker": "STNG",
@@ -63,7 +63,7 @@
       "rationale": "Hormuz shock +17.0 + congestion surge favoring tanker dayrates",
       "unrealized_pnl_usd": -185.35,
       "unrealized_pnl_pct": -0.69,
-      "hold_days": 1
+      "hold_days": 2
     }
   ],
   "closed_trades": [
@@ -462,9 +462,22 @@
     {
       "timestamp": "2026-12-21 21:25 UTC",
       "equity": 96950.53
+    },
+    {
+      "timestamp": "2026-12-22 07:19 UTC",
+      "equity": 96950.53
     }
   ],
   "alerts": [
+    {
+      "id": "QUEUE_SURGE-SYS-202612220719",
+      "timestamp": "2026-12-22 07:19 UTC",
+      "kind": "QUEUE_SURGE",
+      "severity": "HIGH",
+      "ticker": null,
+      "title": "Hormuz Queue Surge (517 Ships Waiting)",
+      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
+    },
     {
       "id": "QUEUE_SURGE-SYS-202612212125",
       "timestamp": "2026-12-21 21:25 UTC",
@@ -815,15 +828,6 @@
       "ticker": null,
       "title": "Hormuz Regime Flipped -> BEARISH",
       "message": "Composite Supply Shock moved to -0.6 (prior regime: NEUTRAL)."
-    },
-    {
-      "id": "QUEUE_SURGE-SYS-202612141517",
-      "timestamp": "2026-12-14 15:17 UTC",
-      "kind": "QUEUE_SURGE",
-      "severity": "HIGH",
-      "ticker": null,
-      "title": "Hormuz Queue Surge (538 Ships Waiting)",
-      "message": "Elevated vessel queuing off Gulf of Oman & Persian Gulf approaches \u2014 bullish freight & Brent risk."
     }
   ]
 }
