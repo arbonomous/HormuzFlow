@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-22 20:33 UTC",
-  "updated_at": "2026-12-26 00:49 UTC",
+  "updated_at": "2026-12-26 05:24 UTC",
   "profile": "Balanced Swing Desk ($100k \u00b7 1.5% risk \u00b7 max 3 positions \u00b7 ATR stops)",
   "starting_equity": 100000.0,
   "cash": 23160.97,
@@ -555,6 +555,10 @@
     },
     {
       "timestamp": "2026-12-26 00:49 UTC",
+      "equity": 100452.11
+    },
+    {
+      "timestamp": "2026-12-26 05:24 UTC",
       "equity": 100452.11
     }
   ],
